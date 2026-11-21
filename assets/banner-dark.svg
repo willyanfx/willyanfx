@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" fill="none" role="img" aria-label="Hey, I'm Willyan — UX Designer and Technical Leader with over 10 years of experience">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="900" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="60%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0B1220"/>
+    </linearGradient>
+    <radialGradient id="glow-dark" cx="708" cy="116" r="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0080F1" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0080F1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="curve-grad" x1="605" y1="116" x2="811" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0080F1"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="beam-grad" x1="605" y1="116" x2="811" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#0080F1"/>
+    </linearGradient>
+    <pattern id="dots-dark" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#94A3B8" fill-opacity="0.12"/>
+    </pattern>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+      @keyframes statusPulse {
+        0%, 100% { opacity: 0.9; }
+        50% { opacity: 0.2; }
+      }
+      @keyframes ambientBreath {
+        0%, 100% { opacity: 0.78; }
+        50% { opacity: 1; }
+      }
+      @keyframes curveBeam {
+        0% { stroke-dashoffset: 26; opacity: 0; }
+        12% { opacity: 1; }
+        82% { opacity: 1; }
+        100% { stroke-dashoffset: -104; opacity: 0; }
+      }
+      @keyframes frameGlow {
+        0%, 100% { stroke-opacity: 0.72; }
+        50% { stroke-opacity: 1; }
+      }
+      @keyframes nodePing {
+        0%, 24%, 48%, 100% { opacity: 0; }
+        34% { opacity: 0.65; }
+      }
+      @keyframes cursorGlide {
+        0%, 12%, 100% { transform: translate(0px, 0px); }
+        28%, 42% { transform: translate(-80px, 2px); }
+        62%, 78% { transform: translate(-72px, 66px); }
+      }
+      @keyframes caretBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+
+      .pulse-dot { animation: statusPulse 2.6s ease-in-out infinite; }
+      .ambient-glow { animation: ambientBreath 5.5s ease-in-out infinite; }
+      .curve-beam {
+        stroke-dasharray: 24 106;
+        stroke-dashoffset: 26;
+        animation: curveBeam 3.8s ease-in-out infinite;
+      }
+      .frame-border { animation: frameGlow 4.5s ease-in-out infinite; }
+      .node-ping { animation: nodePing 9s ease-in-out infinite; }
+      .cursor-glide { animation: cursorGlide 9s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      .caret { animation: caretBlink 1.1s steps(1, end) infinite; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .pulse-dot, .ambient-glow, .curve-beam, .frame-border, .node-ping, .cursor-glide, .caret {
+          animation: none !important;
+        }
+        .curve-beam { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Base Card -->
+  <rect x="0.75" y="0.75" width="898.5" height="238.5" rx="16" fill="url(#bg-dark)" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="897" height="237" rx="15" fill="url(#dots-dark)"/>
+  <rect x="1.5" y="1.5" width="897" height="237" rx="15" fill="url(#glow-dark)" class="ambient-glow"/>
+
+  <!-- Left Content -->
+  <!-- Eyebrow -->
+  <circle cx="48" cy="48" r="7.5" fill="#22C55E" fill-opacity="0.22" class="pulse-dot"/>
+  <circle cx="48" cy="48" r="3.5" fill="#22C55E"/>
+  <text x="64" y="52" fill="#7DD3FC" font-size="11" font-weight="600" letter-spacing="1.8" class="mono">DESIGN × ENGINEERING × LEADERSHIP</text>
+
+  <!-- Display Name -->
+  <text x="44" y="106" fill="#F8FAFC" font-size="40" font-weight="700" letter-spacing="-1" class="sans">Hey, I'm Willyan</text>
+
+  <!-- Subtitle -->
+  <text x="44" y="138" fill="#E2E8F0" font-size="16" font-weight="600" class="sans">UX Designer &amp; Technical Leader <tspan fill="#38BDF8">·</tspan> 10+ Years</text>
+  <text x="44" y="162" fill="#94A3B8" font-size="13.5" font-weight="400" class="sans">Turning complex problems into intuitive user experiences.</text>
+
+  <!-- Capability Chips -->
+  <g transform="translate(44, 184)">
+    <rect x="0" y="0" width="164" height="26" rx="6" fill="#161F30" stroke="#263449" stroke-width="1"/>
+    <text x="82" y="16.5" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="500" class="sans">Product Design (UX/UI)</text>
+
+    <rect x="174" y="0" width="106" height="26" rx="6" fill="#161F30" stroke="#263449" stroke-width="1"/>
+    <text x="227" y="16.5" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="500" class="sans">Frontend Eng</text>
+
+    <rect x="290" y="0" width="76" height="26" rx="6" fill="#0F2537" stroke="#0080F1" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="328" y="16.5" text-anchor="middle" fill="#7DD3FC" font-size="11.5" font-weight="600" class="sans">Shopify</text>
+
+    <rect x="376" y="0" width="118" height="26" rx="6" fill="#161F30" stroke="#263449" stroke-width="1"/>
+    <text x="435" y="16.5" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="500" class="sans">Design Systems</text>
+  </g>
+
+  <!-- Right Graphic: Animated Figma Component x Code Card -->
+  <!-- Component Header Label -->
+  <g transform="translate(582, 25)">
+    <path d="M5 0L7.5 2.5L5 5L2.5 2.5Z M5 6L7.5 8.5L5 11L2.5 8.5Z M0 3L2.5 5.5L0 8L-2.5 5.5Z M10 3L12.5 5.5L10 8L7.5 5.5Z" transform="translate(2.5, 0) scale(0.85)" fill="#38BDF8"/>
+    <text x="17" y="9" fill="#38BDF8" font-size="10.5" font-weight="600" class="mono">Component / Craft</text>
+  </g>
+
+  <!-- Card Body -->
+  <rect x="582" y="42" width="252" height="148" rx="10" fill="#0B111D" fill-opacity="0.94" stroke="#0080F1" stroke-width="1.35" class="frame-border"/>
+
+  <!-- Mini Window Header -->
+  <line x1="583" y1="67" x2="833" y2="67" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="598" cy="54.5" r="3.2" fill="#475569"/>
+  <circle cx="610" cy="54.5" r="3.2" fill="#475569"/>
+  <circle cx="622" cy="54.5" r="3.2" fill="#475569"/>
+  <text x="822" y="58" text-anchor="end" fill="#64748B" font-size="10" class="mono">design-to-code.tsx</text>
+
+  <!-- Bezier Vector Curve Section -->
+  <line x1="605" y1="116" x2="643" y2="81" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="2.5 2.5"/>
+  <line x1="731" y1="89" x2="693" y2="120" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="2.5 2.5"/>
+  <!-- Permanent Curve -->
+  <path d="M 605 116 C 643 81, 693 120, 731 89 C 761 65, 787 93, 811 84" stroke="url(#curve-grad)" stroke-opacity="0.65" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <!-- Animated Light Pulse along Curve -->
+  <path d="M 605 116 C 643 81, 693 120, 731 89 C 761 65, 787 93, 811 84" pathLength="100" stroke="url(#beam-grad)" stroke-width="2.8" stroke-linecap="round" fill="none" class="curve-beam"/>
+
+  <!-- Handle Control Dots -->
+  <circle cx="643" cy="81" r="2.8" fill="#0B111D" stroke="#38BDF8" stroke-width="1.4"/>
+  <circle cx="693" cy="120" r="2.8" fill="#0B111D" stroke="#38BDF8" stroke-width="1.4"/>
+  <!-- Anchor Nodes -->
+  <rect x="601.5" y="112.5" width="7" height="7" rx="1.5" fill="#0B111D" stroke="#0080F1" stroke-width="1.6"/>
+  <circle cx="731" cy="89" r="9" fill="#38BDF8" fill-opacity="0.3" class="node-ping"/>
+  <circle cx="731" cy="89" r="4" fill="#38BDF8" stroke="#0B111D" stroke-width="1.5"/>
+  <rect x="807.5" y="80.5" width="7" height="7" rx="1.5" fill="#0B111D" stroke="#38BDF8" stroke-width="1.6"/>
+
+  <!-- Subtle Code Divider -->
+  <line x1="598" y1="132" x2="818" y2="132" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Code Tokens -->
+  <text x="599" y="150" font-size="10.5" class="mono">
+    <tspan fill="#38BDF8">const</tspan>
+    <tspan fill="#E2E8F0"> craft </tspan>
+    <tspan fill="#64748B">=</tspan>
+    <tspan fill="#E2E8F0"> {</tspan>
+  </text>
+  <text x="611" y="165" font-size="10.5" class="mono">
+    <tspan fill="#94A3B8">ux:</tspan>
+    <tspan fill="#86EFAC"> "intuitive"</tspan><tspan fill="#64748B">,</tspan>
+    <tspan fill="#94A3B8"> code:</tspan>
+    <tspan fill="#7DD3FC"> "clean"</tspan>
+  </text>
+  <text x="599" y="180" fill="#E2E8F0" font-size="10.5" class="mono">}</text>
+  <!-- Blinking Code Caret -->
+  <rect x="609" y="170" width="2" height="11.5" rx="1" fill="#38BDF8" class="caret"/>
+
+  <!-- Figma Selection Handles on the 4 Corners -->
+  <rect x="578.5" y="38.5" width="7" height="7" fill="#0D1117" stroke="#0080F1" stroke-width="1.5"/>
+  <rect x="830.5" y="38.5" width="7" height="7" fill="#0D1117" stroke="#0080F1" stroke-width="1.5"/>
+  <rect x="578.5" y="186.5" width="7" height="7" fill="#0D1117" stroke="#0080F1" stroke-width="1.5"/>
+  <rect x="830.5" y="186.5" width="7" height="7" fill="#0D1117" stroke="#0080F1" stroke-width="1.5"/>
+
+  <!-- Dimension Pill -->
+  <rect x="676" y="198" width="64" height="18" rx="4" fill="#0080F1"/>
+  <text x="708" y="210.5" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="600" class="mono">252 × 148</text>
+
+  <!-- Animated Multiplayer Cursor gliding between design node & code -->
+  <g transform="translate(813, 91)">
+    <g class="cursor-glide">
+      <path d="M0 0L4.5 14L7.8 9.2L13.2 8.2L0 0Z" fill="#0080F1" stroke="#F8FAFC" stroke-width="1.2" stroke-linejoin="round"/>
+      <rect x="12" y="11" width="52" height="17" rx="4" fill="#0080F1"/>
+      <text x="38" y="22.5" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="600" class="sans">willyan</text>
+    </g>
+  </g>
+</svg>
