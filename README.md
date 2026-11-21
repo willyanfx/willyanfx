@@ -126,7 +126,4 @@ I operate at the intersection of **Product Design (UX/UI)** and **Frontend Engin
   <a href="https://x.com/willyanfx">
     <img src="https://img.shields.io/badge/X-@willyanfx-0080F1?style=flat-square&labelColor=0D1117&logo=x&logoColor=FFFFFF" alt="X" />
   </a>
-  <a href="mailto:willyan.fx@gmail.com">
-    <img src="https://img.shields.io/badge/Email-willyan.fx%40gmail.com-0080F1?style=flat-square&labelColor=0D1117&logo=gmail&logoColor=EA4335" alt="Email" />
-  </a>
 </p>
